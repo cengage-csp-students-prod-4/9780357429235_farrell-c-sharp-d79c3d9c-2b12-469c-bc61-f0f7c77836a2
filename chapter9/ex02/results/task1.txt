@@ -1,0 +1,7 @@
+
+Status: FAILED!
+Check: 1
+Test: `ClassifiedAd` class test
+Reason: Unable to run tests.
+Error : str - AssertionError
+Timestamp: 2026-12-06 01:15:17.035271
