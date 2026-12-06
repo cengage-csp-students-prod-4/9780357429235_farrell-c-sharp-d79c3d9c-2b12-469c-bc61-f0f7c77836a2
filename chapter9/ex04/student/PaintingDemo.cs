@@ -16,7 +16,6 @@ public Room(int length, int width, int height)
 		area = Area(length,width,height);
 		gallons = Gallons(area);
 
-		Console.WriteLine($"You need {gallons} gallon(s) of paint for this {area} area room");
 	}
 
 private int Area(int length, int width, int height)
@@ -45,6 +44,12 @@ class PaintingDemo
 		rooms[5] = new Room(12, 142, 9);
 		rooms[6] = new Room(12, 8, 9);
 		rooms[7] = new Room(12, 10, 6);
+
+
+		for (int i = 0; i < 8; i++){
+			Console.WriteLine(rooms[i].area);
+			Console.WriteLine(rooms[i].gallons);
+		}
 
 	}
 }
