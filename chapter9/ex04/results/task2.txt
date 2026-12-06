@@ -1,0 +1,7 @@
+
+Status: FAILED!
+Check: 1
+Test: The `Room` class can be initialized and returns the required number of gallons to paint the room
+Reason: Unable to run tests.
+Error : str - AssertionError
+Timestamp: 2026-12-06 02:15:41.281143
