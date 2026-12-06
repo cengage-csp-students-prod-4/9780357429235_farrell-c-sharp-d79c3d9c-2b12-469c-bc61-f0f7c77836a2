@@ -8,12 +8,11 @@ class DebugNine2
 {
    static void Main()
    {
-      Breakfast special = new Breakfast("French Toast", 4.99);
+      Breakfast special = new Breakfast("French toast", 4.99);
       //Display the info about breakfast
       WriteLine(special.INFO);
       // then display today's special
-      WriteLine($"Today we are having {special.name} for {special.price}",
-         special.name, special.price.ToString("C2", CultureInfo.GetCultureInfo("en-US")));
+      WriteLine($"Today we are having {special.name} for {special.price:C}");
   }
 }
 public class Breakfast
