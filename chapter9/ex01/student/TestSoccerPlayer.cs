@@ -5,10 +5,10 @@ using System.Runtime.CompilerServices;
 
 public class SoccerPlayer
 {
-	public string name = "Gerard Way";
-	public int jerseyNum = 1;
-	public int goals = 4;
-	public int assists = 999;
+	public string Name = "Gerard Way";
+	public int JerseyNum = 1;
+	public int Goals = 4;
+	public int Assists = 999;
 }
 class TestSoccerPlayer
 {
@@ -16,9 +16,9 @@ class TestSoccerPlayer
 	{
 		SoccerPlayer myPlayer = new SoccerPlayer();
 
-		Console.WriteLine(myPlayer.name);
-		Console.WriteLine(myPlayer.jerseyNum);
-		Console.WriteLine(myPlayer.goals);
-		Console.WriteLine(myPlayer.assists);
+		Console.WriteLine(myPlayer.Name);
+		Console.WriteLine(myPlayer.JerseyNum);
+		Console.WriteLine(myPlayer.Goals);
+		Console.WriteLine(myPlayer.Assists);
 	}
 }

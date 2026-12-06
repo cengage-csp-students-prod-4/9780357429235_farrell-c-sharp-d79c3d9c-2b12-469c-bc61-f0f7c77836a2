@@ -1,28 +1,24 @@
 
-Status: FAILED!
+Status: PASSED!
 Check: 1
 Test: Set and get the `Name` property
-Reason: Unable to run tests.
-Error : str - AssertionError
-Timestamp: 2026-12-06 00:54:37.571261
+Reason: None
+Timestamp: 2026-12-06 00:55:26.341604
 
-Status: FAILED!
+Status: PASSED!
 Check: 2
 Test: Set and get the `JerseyNum` property
-Reason: Unable to run tests.
-Error : str - AssertionError
-Timestamp: 2026-12-06 00:54:37.571513
+Reason: None
+Timestamp: 2026-12-06 00:55:26.341860
 
-Status: FAILED!
+Status: PASSED!
 Check: 3
 Test: Set and get the `Goals` property
-Reason: Unable to run tests.
-Error : str - AssertionError
-Timestamp: 2026-12-06 00:54:37.571630
+Reason: None
+Timestamp: 2026-12-06 00:55:26.341979
 
-Status: FAILED!
+Status: PASSED!
 Check: 4
 Test: Set and get the `Assists` property
-Reason: Unable to run tests.
-Error : str - AssertionError
-Timestamp: 2026-12-06 00:54:37.571729
+Reason: None
+Timestamp: 2026-12-06 00:55:26.342082
