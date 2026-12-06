@@ -5,29 +5,43 @@ using System.Formats.Asn1;
 
 public class Room
 {
-public int length;
-public int width;
-public int height;
-public int area;
-public int gallons;
+private int length;
+private int width;
+private int height;
+private int area;
+private int gallons;
 
 public Room(int length, int width, int height)
 	{
-		area = Area(length,width,height);
-		gallons = Gallons(area);
+		this.length = length;
+		this.width = width;
+		this.height = height;
+
+
+		area = calcArea(length,width,height);
+		gallons = calcGallons(area);
 
 	}
 
-private int Area(int length, int width, int height)
+private int calcArea(int length, int width, int height)
 	{
 		return (length*height*2) + (width*height*2);
 	}
 
-private int Gallons(int area)
+private int calcGallons(int area)
 	{
 		return (int)Math.Ceiling(area / 350.0);
 	}
 
+
+public int Area
+	{
+		get {return area;}
+	}
+public int Gallons
+	{
+		get {return gallons;}
+	}
 
 }
 class PaintingDemo
@@ -47,8 +61,8 @@ class PaintingDemo
 
 
 		for (int i = 0; i < 8; i++){
-			Console.WriteLine(rooms[i].area);
-			Console.WriteLine(rooms[i].gallons);
+			Console.WriteLine(rooms[i].Area);
+			Console.WriteLine(rooms[i].Gallons);
 		}
 
 	}
