@@ -4,8 +4,8 @@ using System.Globalization;
 public class ClassifiedAd
 {
 	public string Category {get; set;}
-	public int NumberOfWords {get; set;}
-	public double Price{get {return NumberOfWords * 0.09;} }
+	public int Words {get; set;}
+	public double Price{get {return Words * 0.09;} }
 }
 
 class TestClassifiedAd
@@ -15,16 +15,16 @@ class TestClassifiedAd
 		ClassifiedAd ad1 = new ClassifiedAd();
 
 		ad1.Category = "Lead Singer";
-		ad1.NumberOfWords = 81;
+		ad1.Words = 81;
 
-		Console.WriteLine($"The classified ad with {ad1.NumberOfWords} words in category {ad1.Category} costs {ad1.Price:C}");		
+		Console.WriteLine($"The classified ad with {ad1.Words} words in category {ad1.Category} costs {ad1.Price:C}");		
 		
 		ClassifiedAd ad2 = new ClassifiedAd();
 
 		ad2.Category = "Pyro Tech";
-		ad2.NumberOfWords = 100;
+		ad2.Words = 100;
 
-		Console.WriteLine($"The classified ad with {ad2.NumberOfWords} words in category {ad2.Category} costs {ad2.Price:C}");
+		Console.WriteLine($"The classified ad with {ad2.Words} words in category {ad2.Category} costs {ad2.Price:C}");
 
 	}
 }
