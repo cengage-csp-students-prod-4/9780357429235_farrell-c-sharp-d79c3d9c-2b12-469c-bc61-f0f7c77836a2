@@ -18,13 +18,13 @@ class TestClassifiedAd
 		ad1.Words = 60;
 
 		Console.WriteLine($"The classified ad with {ad1.Words} words in category {ad1.Category} costs {ad1.Price:C}");		
-		/*
+	
 		ClassifiedAd ad2 = new ClassifiedAd();
 
 		ad2.Category = "Used Car";
 		ad2.Words = 100;
 
 		Console.WriteLine($"The classified ad with {ad2.Words} words in category {ad2.Category} costs {ad2.Price:C}");
-*/
+
 	}
 }

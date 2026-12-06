@@ -4,6 +4,7 @@ Check: 1
 Test: Output matches desired format
 Reason: Unable to find '['(The classified ad with)\\s\\d+\\s(words in category)\\s(\\w+\\s){1,}(costs\\s\\$\\d\\.\\d{2})(\\r\\n|\\r|\\n)*+(The classified ad with)\\s\\d+\\s(words in category)\\s(\\w+\\s){1,}(costs\\s\\$\\d\\.\\d{2})']' in the program's output.
 The classified ad with 60 words in category Help Wanted costs ¤5.40
+The classified ad with 100 words in category Used Car costs ¤9.00
 .
 Error : AssertionError - 
-Timestamp: 2026-12-06 01:40:48.778346
+Timestamp: 2026-12-06 01:41:11.733673
