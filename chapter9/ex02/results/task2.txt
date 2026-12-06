@@ -1,0 +1,10 @@
+
+Status: FAILED!
+Check: 1
+Test: Output matches desired format
+Reason: Unable to find '['(The classified ad with)\\s\\d+\\s(words in category)\\s(\\w+\\s){1,}(costs\\s\\$\\d\\.\\d{2})(\\r\\n|\\r|\\n)*+(The classified ad with)\\s\\d+\\s(words in category)\\s(\\w+\\s){1,}(costs\\s\\$\\d\\.\\d{2})']' in the program's output.
+The classified ad with 1000 words in category Used Car cost ¤90.00
+The classified ad with 80 words in category Lead Singer cost ¤7.20
+.
+Error : AssertionError - 
+Timestamp: 2026-12-06 01:15:32.588065
