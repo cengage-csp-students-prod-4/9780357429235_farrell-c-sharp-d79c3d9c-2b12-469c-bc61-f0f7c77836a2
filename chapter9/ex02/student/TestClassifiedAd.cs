@@ -4,7 +4,7 @@ using System.Globalization;
 public class ClassifiedAd
 {
 	public string Category;
-	public int numOfWords;
+	public int NumberOfWords;
 	public const double PRICE = 0.09; 
 }
 
@@ -15,14 +15,14 @@ class TestClassifiedAd
 		ClassifiedAd ad = new ClassifiedAd();
 
 		ad.Category = "Lead Singer";
-		ad.numOfWords = 81;
+		ad.NumberOfWords = 81;
 
-		Console.WriteLine($"The classified ad with {ad.numOfWords} words in category {ad.Category} costs {(ad.numOfWords * ClassifiedAd.PRICE):C}");
+		Console.WriteLine($"The classified ad with {ad.NumberOfWords} words in category {ad.Category} costs {(ad.NumberOfWords * ClassifiedAd.PRICE):C}");
 
 		ad.Category = "Pyro Tech";
-		ad.numOfWords = 100;
+		ad.NumberOfWords = 100;
 
-		Console.WriteLine($"The classified ad with {ad.numOfWords} words in category {ad.Category} costs {(ad.numOfWords * ClassifiedAd.PRICE):C}");
+		Console.WriteLine($"The classified ad with {ad.NumberOfWords} words in category {ad.Category} costs {(ad.NumberOfWords * ClassifiedAd.PRICE):C}");
 
 	}
 }
