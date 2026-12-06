@@ -14,15 +14,15 @@ class TestClassifiedAd
 	{
 		ClassifiedAd ad1 = new ClassifiedAd();
 
-		ad1.Category = "Lead Singer";
-		ad1.Words = 81;
+		ad1.Category = "Used Car";
+		ad1.Words = 100;
 
 		Console.WriteLine($"The classified ad with {ad1.Words} words in category {ad1.Category} costs {ad1.Price:C}");		
 		
 		ClassifiedAd ad2 = new ClassifiedAd();
 
-		ad2.Category = "Pyro Tech";
-		ad2.Words = 100;
+		ad2.Category = "Help Wanted";
+		ad2.Words = 60;
 
 		Console.WriteLine($"The classified ad with {ad2.Words} words in category {ad2.Category} costs {ad2.Price:C}");
 

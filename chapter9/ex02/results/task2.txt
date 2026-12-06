@@ -3,8 +3,8 @@ Status: FAILED!
 Check: 1
 Test: Output matches desired format
 Reason: Unable to find '['(The classified ad with)\\s\\d+\\s(words in category)\\s(\\w+\\s){1,}(costs\\s\\$\\d\\.\\d{2})(\\r\\n|\\r|\\n)*+(The classified ad with)\\s\\d+\\s(words in category)\\s(\\w+\\s){1,}(costs\\s\\$\\d\\.\\d{2})']' in the program's output.
-The classified ad with 81 words in category Lead Singer costs ¤7.29
-The classified ad with 100 words in category Pyro Tech costs ¤9.00
+The classified ad with 100 words in category Used Car costs ¤9.00
+The classified ad with 60 words in category Help Wanted costs ¤5.40
 .
 Error : AssertionError - 
-Timestamp: 2026-12-06 01:38:11.568659
+Timestamp: 2026-12-06 01:39:19.275293
