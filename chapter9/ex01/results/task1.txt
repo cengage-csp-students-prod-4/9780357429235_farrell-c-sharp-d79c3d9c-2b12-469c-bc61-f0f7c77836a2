@@ -4,25 +4,25 @@ Check: 1
 Test: Set and get the `Name` property
 Reason: Unable to run tests.
 Error : str - AssertionError
-Timestamp: 2026-12-03 01:23:06.572934
+Timestamp: 2026-12-06 00:54:37.571261
 
 Status: FAILED!
 Check: 2
 Test: Set and get the `JerseyNum` property
 Reason: Unable to run tests.
 Error : str - AssertionError
-Timestamp: 2026-12-03 01:23:06.573146
+Timestamp: 2026-12-06 00:54:37.571513
 
 Status: FAILED!
 Check: 3
 Test: Set and get the `Goals` property
 Reason: Unable to run tests.
 Error : str - AssertionError
-Timestamp: 2026-12-03 01:23:06.573259
+Timestamp: 2026-12-06 00:54:37.571630
 
 Status: FAILED!
 Check: 4
 Test: Set and get the `Assists` property
 Reason: Unable to run tests.
 Error : str - AssertionError
-Timestamp: 2026-12-03 01:23:06.573361
+Timestamp: 2026-12-06 00:54:37.571729
