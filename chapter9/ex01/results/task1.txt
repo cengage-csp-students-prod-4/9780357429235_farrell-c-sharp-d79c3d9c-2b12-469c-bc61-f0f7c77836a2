@@ -3,22 +3,22 @@ Status: PASSED!
 Check: 1
 Test: Set and get the `Name` property
 Reason: None
-Timestamp: 2026-12-06 00:55:26.341604
+Timestamp: 2026-12-06 00:55:43.016569
 
 Status: PASSED!
 Check: 2
 Test: Set and get the `JerseyNum` property
 Reason: None
-Timestamp: 2026-12-06 00:55:26.341860
+Timestamp: 2026-12-06 00:55:43.016800
 
 Status: PASSED!
 Check: 3
 Test: Set and get the `Goals` property
 Reason: None
-Timestamp: 2026-12-06 00:55:26.341979
+Timestamp: 2026-12-06 00:55:43.016919
 
 Status: PASSED!
 Check: 4
 Test: Set and get the `Assists` property
 Reason: None
-Timestamp: 2026-12-06 00:55:26.342082
+Timestamp: 2026-12-06 00:55:43.017029
