@@ -38,5 +38,13 @@ class PaintingDemo
 		Room[] rooms = new Room[8];
 
 		rooms[0] = new Room(12, 10, 9);
+		rooms[1] = new Room(125, 10, 5);
+		rooms[2] = new Room(2, 10, 91);
+		rooms[3] = new Room(5, 5, 5);
+		rooms[4] = new Room(11, 10, 9);
+		rooms[5] = new Room(12, 142, 9);
+		rooms[6] = new Room(12, 8, 9);
+		rooms[7] = new Room(12, 10, 6);
+
 	}
 }
