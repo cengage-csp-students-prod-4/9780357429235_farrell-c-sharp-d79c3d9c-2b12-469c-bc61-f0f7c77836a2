@@ -12,7 +12,7 @@ class DebugNine2
       //Display the info about breakfast
       WriteLine(special.INFO);
       // then display today's special
-      WriteLine($"Today we are having {special.name} for {special.price:C}");
+      WriteLine($"Today we are having {special.name} for " + special.price.ToString("C2", CultureInfo.GetCultureInfo("en-US")));
   }
 }
 public class Breakfast
